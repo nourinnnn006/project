@@ -1,0 +1,28 @@
+body{
+    background:#f8f9fa;
+}
+
+.card{
+    border-radius:20px;
+}
+
+img{
+    transition:.4s;
+}
+
+img:hover{
+    transform:scale(1.05);
+}
+
+h2{
+    color:#212529;
+}
+
+.text-warning{
+    color:#f59e0b !important;
+}
+
+.btn{
+    padding:12px 30px;
+    border-radius:10px;
+}

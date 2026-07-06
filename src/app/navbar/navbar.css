@@ -1,0 +1,32 @@
+.navbar{
+    background-color: #343333 !important;
+    padding: 15px 30px;
+}
+
+.navbar-brand{
+    color: rgb(147, 141, 141) !important;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+.navbar-brand:hover{
+    color: #6d474d !important;
+}
+
+.nav-link{
+    color: white !important;
+    font-size: 1.1rem;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #941e30 !important;
+}
+
+.navbar-toggler{
+    border-color: rgb(169, 92, 92);
+}
+
+.navbar-toggler-icon{
+    filter: brightness(0) invert(1);
+}

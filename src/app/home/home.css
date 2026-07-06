@@ -1,0 +1,10 @@
+:host{
+    display: block;
+    background: linear-gradient(
+        to bottom,
+        #fff5f7,
+        #ffeef2,
+        #fff
+    );
+    min-height: 100vh;
+}

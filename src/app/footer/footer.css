@@ -1,0 +1,20 @@
+footer{
+    background-color: #323232;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+footer h3{
+    color: #ffb6c1;
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover{
+    color: #ffb6c1;
+}

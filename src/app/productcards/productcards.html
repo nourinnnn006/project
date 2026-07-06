@@ -1,0 +1,17 @@
+<div class="card">
+    <img [src]="product.image" class="card-img-top" alt="Car Image">
+
+    <div class="card-body">
+        <h5>{{ product.brand }}</h5>
+        <h6>{{ product.model }}</h6>
+
+        <p>₹ {{ product.price }}</p>
+
+        <p><strong>ID:</strong> {{ product.id }}</p>
+
+        <a class="btn btn-primary"
+           [routerLink]="['/singlepage', product.id]">
+            Buy Now
+        </a>
+    </div>
+</div>
